@@ -1,0 +1,30 @@
+.detail{
+    margin-bottom: 3.5rem;
+}
+
+.detail h5{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #fff;
+}
+
+.detail p{
+    color: #fff;
+    font-size: 0.8rem;
+}
+
+.detail .icon-div{
+    cursor: pointer;
+}
+
+.tab6-content-section{
+    height: 60vh;
+}
+@media screen and (max-width:600px) {
+    .tab6-content-section{
+        height: fit-content;
+    }
+}

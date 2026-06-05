@@ -1,0 +1,71 @@
+/* App Layout */
+.app-container {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+
+  }
+
+  .tab5-content-section .content-section h5{
+    color: #fff;
+  }
+  
+  /* Dropdown Styling */
+  .dropdown-container {
+    position: relative;
+    width: 200px;
+  }
+  
+  .dropdown-button {
+    width: 100%;
+    padding: 10px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    color: #fff;
+  }
+  
+  .dropdown-menu1 {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    margin-top: 5px;
+    list-style-type: none;
+    padding: 0;
+    background-color: #fff;
+  }
+
+  .dropdown-menu1 > :last-child {
+  z-index: 1;
+}
+  
+  .dropdown-item1 {
+    padding: 10px;
+    cursor: pointer;
+  }
+  
+  .dropdown-item:hover {
+    background-color: #f0f0f0;
+  }
+  
+  /* Section Styling */
+ .content-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+ }
+ .tab5-content-section .button-group-area{
+    margin-top: 25rem;
+ }
+
+ @media screen and (max-width:991px) {
+  .tab5-content-section .button-group-area{
+      margin-top: 2rem !important;
+  }
+  .dropdown-menu1{
+    box-shadow: 0px 0px 25px -8px #cccc;
+  }
+}

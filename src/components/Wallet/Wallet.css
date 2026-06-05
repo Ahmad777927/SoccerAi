@@ -1,0 +1,126 @@
+.wallet-heading-area{
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0px 1px 5px -2px #080F34;
+    padding: 1rem 1rem;
+    border-radius: 8px;
+    margin-top: 2rem;
+}
+
+.wallet-heading-area h5{
+    color:#fff;
+    font-weight: 500;
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+.wallets-detail{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem 0;
+    box-shadow: 0px 1px 5px -2px #080F34;
+    padding: 1rem 1rem;
+    border-radius: 8px;
+}
+
+.wallets-detail h5{
+    color:#fff;
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 0;
+}
+
+.wallets-detail .status{
+    background-color: #239311;
+    color: #fff;
+    width: 6rem;
+    height: 1.8rem;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    margin-left: -3rem;
+}
+
+
+
+ .no-wallet-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin: 8rem 0;
+ }
+
+ .no-wallet-container p{
+    margin-bottom: 0;
+    color: #C9C9C9;
+ }
+
+ .no-wallet-container button{
+    border: none;
+ }
+
+ .no-wallet-container a{
+    background-color: #2CCFA7;
+    color: #fff;
+    width: 8rem;
+    height: 2.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+  
+ }
+
+ .action-btn-area img{
+    cursor: pointer;
+ }
+
+ .action-btn-area:first-of-type img {
+    margin-left: 0.5rem;
+}
+
+
+@media screen and (max-width:600px) {
+    .wallet-heading-area{
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .wallets-detail{
+        gap: 1rem;
+        flex-direction: column;
+        align-items: baseline;
+    }
+    .wallets-detail .status{
+        margin-left: 0;
+    }
+    .token-section{
+        margin-top: 5rem;
+    }
+    .add-wallet-section .button-group-area{
+        margin-top: 2rem !important;
+    }
+    .add-wallet-container .input-field-area input{
+        width: 100% !important;
+    }
+
+}
+
+@media screen and (max-width:400px) {
+    .wallet-heading-area{
+        margin-top: 5rem;
+    }
+    .add-wallet-btn a{
+        top: 6rem;
+        left: 2rem;
+    }
+    .wallets-detail h5{
+        line-break: anywhere;
+    }
+    .add-wallet-container{
+        margin-top: 5rem;
+    }
+}

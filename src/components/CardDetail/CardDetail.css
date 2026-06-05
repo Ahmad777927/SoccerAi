@@ -1,0 +1,110 @@
+.card-detail-area .card-detail-info {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.card-detail-area .card-detail-info h4{
+    font-size: 3rem;
+    text-shadow: 0px 1px 2px #0F051D;
+    width: fit-content;
+    margin: 1rem auto;
+    color: #fff;
+}
+
+.card-detail-area .card-detail-info:first-child h4{
+    display: flex;
+    gap: 0.5rem;
+    flex-direction: row-reverse;
+}
+
+.card-detail-area .card-detail-info h4 span{
+    color: #2CCFA7;
+}
+
+
+.card-detail-area .card-detail-info p{
+    width: 50%;
+    margin: auto;
+    color: #fff;
+}
+
+.card-detail-info p{
+    color: #7B7583;
+    /* font-size: 0.9rem; */
+    line-height: 1.5rem;
+}
+
+.card-detail-info button{
+    width: 10rem;
+    height: 2.4rem;
+    background-color: #2CCFA7;
+    border: none;
+    border-radius: 25px;
+    color: #fff;
+    font-weight: 700;
+    margin: 1.5rem 0 2rem;
+    cursor: pointer;
+    padding-bottom: 2px;
+}
+
+
+/* .card-detail-info button img{
+    position: relative;
+    top: 5px;
+    margin-left: 0.4rem;
+} */
+
+.card-detail-info .coin-img{
+    display: flex;
+    gap: 2rem ;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem 0 0;
+}
+
+.card-detail-info:first-child .coin-img{
+    display: none;
+}
+
+.card-detail-info:nth-child(2) .coin-img{
+    display: none;
+}
+
+.card-detail-info .card-img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    margin: 2rem 0 0;
+    flex-wrap: wrap;
+}
+
+.card-detail-info .card-img img{
+    width: 12rem;
+}
+
+
+.card-detail-info:first-child .card-img{
+    display: none;
+}
+
+.card-detail-info:nth-child(3) .card-img{
+    display: none;
+}
+
+
+@media screen and (max-width:560px) {
+    .card-detail-area .card-detail-info p{
+        width: auto;
+        padding: 0 1rem;
+    }
+    .card-detail-info .coin-img{
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width:450px) {
+    .card-detail-area .card-detail-info h4{
+        font-size: 2.6rem;
+    }
+}

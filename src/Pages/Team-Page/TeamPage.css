@@ -1,0 +1,70 @@
+
+.teampage-hero h1{
+    text-shadow: 0px 1px 2px #0F051D;
+    color: #fff;
+}
+
+.teampage-hero .right-side-section{
+    display: none !important;
+}
+
+.teampage-hero .left-side-section img{
+    display: none !important;
+} 
+
+.teampage-hero .left-side-section .community-section{
+    display: none !important;
+}
+
+.teampage-hero .left-side-section button{
+    display: none !important;
+}
+
+.teampage-hero .main-hero-section-container{
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.teampage-hero .left-side-section h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.teampage-hero .left-side-section p{
+    width: 100%;
+    margin-bottom: 2.5rem;
+    color: #fff;
+}
+
+.teampage-section .custom-card-info{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.teampage-section .custom-card-info span , .teampage-section .custom-card-info p{
+   font-weight: 600;
+   color: #fff;
+}
+
+@media screen and (max-width:400px) {
+    .teampage-hero .left-side-section h1{
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width:450px) {
+    .custom-card-info h4{
+        font-size: inherit !important; 
+    }
+    .soccer-hero .left-side-section h1{
+        flex-direction: row;
+    }
+    .teampage-hero h1{
+        font-size: 2rem !important;
+    }
+}

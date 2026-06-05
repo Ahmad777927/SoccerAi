@@ -1,0 +1,23 @@
+.custom-carsouel1-container .carousel-item img{
+    width: 80%;
+    position: relative;
+    left: 3rem;
+}
+.custom-carsouel1-container .carousel-indicators{
+    bottom: -12rem;
+}
+
+.custom-carsouel1-container .carousel-indicators button{
+    background-color: #fff !important;
+}
+
+@media screen and (max-width:1070px) {
+    .custom-carsouel1-container .carousel-item img{
+        width: 70%;
+        position: relative;
+        left: 5rem;
+    }
+    .custom-carsouel1-container .carousel-indicators{
+        bottom: -10rem;
+    }
+}

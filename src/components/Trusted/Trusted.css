@@ -1,0 +1,15 @@
+.trusted-comapanies-area{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem 0;
+}
+.trusted-comapanies-area img{
+    max-width: 100%;
+}
+
+@media screen and (max-width:600px) {
+    .trusted-companies-section{
+        display: none;
+    }
+}

@@ -1,0 +1,189 @@
+.offer-card-info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+    gap: 2rem;
+}
+
+.offer-card-info h3{
+    color: #231D4F;
+    font-size: 2rem;;
+    padding: 0rem 1rem;
+    margin-top: 2rem;
+}
+
+.offer-card-info h3 span:nth-child(2){
+    color: #848199;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.offer-card-info h2{
+    color: #231D4F;
+    font-size: 1.8rem;
+    margin: 0.5rem 0;   
+    padding: 1rem 1rem;
+}
+.offer-card-info .sub-title{
+    color: #848199;
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin:0.5rem 0;
+    display: inline-block;
+}
+.offer-card-info ul li{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    margin: 1rem 0;
+    width: 21rem;
+    line-height: 1.8rem;
+    gap: 1rem;
+    color: #848199;
+}
+
+
+.offer-card:nth-child(1){
+    background-color: #E9EFFC;
+    height: 33rem;
+    border-radius: 30px;
+}
+
+.offer-card:nth-child(1) .offer-card-upper-area{
+    padding: 2rem 1rem;
+}
+
+
+.offer-card:nth-child(1) ul li:nth-child(3) {
+    display: none;
+}
+
+.offer-card:nth-child(1) ul li:nth-child(4) {
+    display: none;
+}
+
+.offer-card:nth-child(1) h3{
+    padding: 0;
+}
+
+.offer-card:nth-child(1) h2{
+    padding: 1rem 0;
+}
+
+.offer-card:nth-child(2){
+    background-color: #2CCFA7;
+    border-radius: 30px;
+    box-shadow: 0px 34.8px 40.89px 0px #2ccfa745;
+}
+
+.offer-card:nth-child(2) h3:nth-child(1){
+    color: #fff;
+}
+
+
+.offer-card:nth-child(2) h3 span:nth-child(1){
+    color: #FE8900;
+    position: relative;
+}
+
+.offer-card:nth-child(2) h3 span:nth-child(1)::after{
+    content: "🞨";
+    position: absolute;
+    left: 0;
+    color: #FE8900;
+    font-size: 80px;
+    top: -1.9rem;
+}
+
+.offer-card:nth-child(2) ul li{
+    color: #fff;
+    margin-left: 1rem;
+}
+
+.offer-card:nth-child(2) .sub-title{
+    display: none;
+}
+
+.offer-card:nth-child(2) h2{
+    color: #fff;
+    width: 12rem;
+}
+
+.offer-card:nth-child(2) h3{
+    color: #fff;
+    margin-top: 4rem;
+}
+
+.offer-card:nth-child(2) h3 span.time{
+    color: #fff;
+}
+
+
+.offer-card:nth-child(2) a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    margin-bottom: 2rem;
+}
+
+.offer-card:nth-child(1) .offer-text{
+    display: none;
+}
+
+.offer-card button{
+    color: #2CCFA7;
+    background-color: #fff;
+    border: none;
+    width: 16rem;
+    height: 3rem;
+    font-size: 1rem;
+    border-radius: 40px;
+    cursor: pointer;
+    font-weight: 700;
+    background-color: #eafaf6;
+    margin-top: 6rem;
+    margin-left: 2rem;
+}
+
+
+.offer-card:nth-child(2) button{
+    background-color: #fff;
+    margin: 1rem 2rem;
+}
+
+
+.offer-card .offer-text{
+    background-color: #fff;
+    color: #2CCFA7;
+    padding: 0.5rem 2rem;
+    float: right;
+    border-radius: 40px;
+    position: relative;
+    bottom: 3rem;
+    font-weight: 600;
+    right: 1rem;
+}
+
+@media screen and (max-width:767px) {
+    .offer-card-info{
+        flex-direction: column;
+        gap: 4rem;
+    }
+}
+
+@media screen and (max-width:410px) {
+    .offer-card-info ul li{
+        width: fit-content;
+    }
+}
+
+@media screen and (max-width:400px) {
+    .offer-card:nth-child(2){
+        width: 18rem;
+    }
+    .offer-card{
+        width: 18rem;
+    }
+}

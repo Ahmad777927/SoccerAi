@@ -1,0 +1,13 @@
+@media screen and (max-width:560px) {
+    .perks-main-area .perks-heading-area h3{
+        font-size: 2.6rem !important;
+    }
+}
+
+.player-detail-hero .konnect-img-text{
+    display: none !important;
+}
+
+.player-detail-hero .padel-btn{
+    display: none;
+}

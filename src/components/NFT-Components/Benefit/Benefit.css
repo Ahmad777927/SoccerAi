@@ -1,0 +1,140 @@
+.nft-benefit-main-container .nft-benefit-heading{
+    text-align: center;
+}
+
+.nft-benefit-main-container .nft-benefit-heading h3{
+    font-size: 3rem;
+    text-shadow: 0px 1px 2px #0F051D;
+    margin: 0.5rem;
+    color: #fff;
+}
+
+.nft-benefit-main-container .nft-benefit-heading h3 span{
+    color: #2CCFA7;
+}
+.nft-benefit-main-container .nft-benefit-heading p{
+    width: 55%;
+    margin: auto;
+    line-height: 1.5rem;
+    color: #fff;
+    font-size: 0.9rem;
+}
+.custom-card-area {
+    display: grid;
+  
+    grid-template-columns: minmax(100px, 1fr) 1fr 1fr;
+    gap: 2rem;
+    max-width: 1130px;
+    margin:2rem auto;
+    padding: 0 2rem;
+}
+.custom-card-info{
+    background: linear-gradient(0deg, #ffffff00 42.72%, #ffffff1f 130.67%);
+    box-shadow: -2px 0px 38px 11px;
+    border: 2px solid #ffffff1f;
+    border-radius: 6px;
+    padding: 1rem;
+    /* height: 16rem; */
+}
+
+.custom-card-info h4{
+    margin-top: 1rem;
+    color: #2CCFA7;
+    font-size: 1.3rem;
+    line-height: 1.8rem;
+    font-weight: 600;
+}
+
+.custom-card-info p{
+    margin-top: 1rem;
+    color: #fff;
+    font-size: 0.9rem;
+    line-height: 1.6rem;
+    font-weight: 400;
+}
+
+.nft-player-card-heading{
+    text-align: center;
+}
+
+.nft-player-card-heading h3{
+    font-size: 3rem;
+    margin-bottom: 2rem;
+    text-shadow: 0px 1px 2px #0F051D;
+    color: #fff;
+}
+
+.nft-player-card-heading h3 span{
+    color: #2CCFA7;
+}
+
+.nft-player-card-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.nft-player-card-container .nft-player-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.nft-player-card-container .nft-player-card button{
+    background-color: #2CCFA7;
+    border: none;
+    border-radius: 4px;
+    width: 5rem;
+    height: 2rem;
+    color: #fff;
+    box-shadow: 0px 3.34px 3.34px 0px #00000040;
+    cursor: pointer;
+}
+
+.nft-player-card{
+    text-align: center;
+}
+
+.nft-player-card .explore-btn{
+    background-color: #2CCFA7;
+    border: none;
+    border-radius: 4px;
+    width: 11rem;
+    height: 2.5rem;
+    border-radius: 20px;
+    font-size: 1rem;
+    color: #fff;
+    margin: 3rem auto 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+
+
+@media screen and (max-width:860px) {
+    .custom-card-area{
+        grid-template-columns: minmax(100px, 1fr) 1fr;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .custom-card-area {
+        grid-template-columns: minmax(100px, 1fr);
+    }
+    .nft-benefit-main-container .nft-benefit-heading h3{
+        font-size: 2.6rem;
+    }
+    .nft-benefit-main-container .nft-benefit-heading p{
+        width: auto;
+        padding: 0 2rem;
+    }
+    .nft-player-card-heading h3{
+        font-size: 2.6rem;
+    }
+}

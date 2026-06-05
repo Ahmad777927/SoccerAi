@@ -1,0 +1,49 @@
+  
+  .toggle-switch {
+    width: 35px;
+    height: 20px;
+    background-color: #ccc;
+    border-radius: 25px;
+    position: relative;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .toggle-switch.active {
+    background-color: #4caf50;
+  }
+  
+  .toggle-knob {
+    width: 12px;
+    height: 12px;
+    background-color: #21222B;
+    border-radius: 50%;
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    transition: left 0.3s ease;
+  }
+  
+  .toggle-switch.active .toggle-knob {
+    left: 20px;
+  }
+  .container-2-content h5{
+    font-weight: 500;
+    font-size: 1.1rem;
+    color: #fff;
+  }
+  .container-2-content{
+    display: flex;
+    justify-content: space-between;
+    margin: 0.5rem 0;
+  }
+
+  .tab2-container2 .button-group-area{
+    margin-top: 25rem;
+  }
+
+  @media screen and (max-width:991px) {
+    .tab2-container2 .button-group-area{
+      margin-top: 2rem;
+    }
+  }

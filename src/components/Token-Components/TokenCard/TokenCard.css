@@ -1,0 +1,22 @@
+.token-card-container .token-card-heading{
+    text-align: center;
+    margin-top: 4rem;
+}
+
+.token-card-container .token-card-heading h3{
+    font-size: 3rem;
+    text-shadow: 0px 1px 2px #0F051D;
+    color: #fff;
+}
+
+.token-card-container .token-card-heading h3 span{
+    color:#2CCFA7
+}
+
+@media screen and (max-width:520px) {
+   
+    .token-card-container .token-card-heading h3{
+
+        font-size: 2.6rem;
+    }
+}

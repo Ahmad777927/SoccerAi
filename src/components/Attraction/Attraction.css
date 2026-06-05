@@ -1,0 +1,12 @@
+.attraction-heading{
+    text-align: center;
+    margin-top: 4rem;
+}
+
+.attraction-heading h3{
+    font-size: 3rem;
+    color: #fff;
+}
+.attraction-heading h3 span{
+    color: #2CCFA7;
+}

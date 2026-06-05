@@ -1,0 +1,58 @@
+.tab3-content-container .nav-tabs .nav-item.show .nav-link, .nav-tabs .nav-link.active{
+    color: #2CCFA7 !important;
+    border-bottom: 2px solid#2CCFA7 !important;
+    font-weight: 600;
+    background-color: transparent !important;
+}
+
+.nav-tabs .nav-link{
+    border: none !important;
+    color: #fff;
+}
+
+.tab3-content-container .nav-tabs .nav-link:focus, .nav-tabs .nav-link:hover{
+    border: none;
+}
+.nav-tabs{
+    width: fit-content;
+}
+
+.add-wallet-btn {
+    border: none;
+}
+
+.add-wallet-btn a{
+    position: absolute;
+    right: 40px;
+    margin-top: 0.8rem;
+    background-color: #2CCFA7;
+    color: #fff;
+    width: 6.5rem;
+    height: 2.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    font-size: 0.9rem;
+}
+.padel-coin-detail:first-child .token-coin-detail img{
+    display: none;
+}
+
+.padel-coin-detail:nth-child(2) .token-coin-detail{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+
+.padel-coin-detail:nth-child(2) {
+    margin-bottom: 22rem; 
+}
+
+@media screen and (max-width:991px) {
+    .padel-coin-detail:nth-child(2) {
+        margin-bottom: inherit; 
+    }
+}

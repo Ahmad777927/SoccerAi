@@ -1,0 +1,31 @@
+.participent-heading{
+    text-align: center;
+    margin-top: 4rem;
+    margin-bottom: 2rem;
+}
+
+.participent-heading h3{
+    font-size: 3rem;
+    text-shadow: 0px 1px 2px #0F051D;
+    color: #fff;
+}
+
+.participent-heading h3 span{
+    color: #2CCFA7;
+
+}
+.view-profile{
+    background-color: #2CCFA7;
+    border: none;
+    width: 11rem;
+    height: 2.5rem;
+    border-radius: 20px;
+    font-size: 1rem;
+    color: #fff;
+    margin: 3rem auto 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}

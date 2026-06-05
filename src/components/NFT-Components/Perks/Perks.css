@@ -1,0 +1,14 @@
+.perks-main-area .perks-heading-area{
+    text-align: center;
+    margin-top: 4rem;
+}
+
+.perks-main-area .perks-heading-area h3{
+    font-size: 3rem;
+    text-shadow: 0px 1px 2px #0F051D;
+    color: #fff;
+}
+
+.perks-main-area .perks-heading-area h3 span{
+    color: #2CCFA7;
+}

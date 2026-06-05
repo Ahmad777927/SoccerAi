@@ -1,0 +1,101 @@
+.chat-container .chat-detail{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.chat-container .chat-detail .user-details{
+    flex: 1;
+}
+
+.chat-container .chat-detail img{
+    width: 5rem;
+}
+
+.user-img{
+    position: relative;
+    display: inline-block; 
+}
+.chat-container .chat-detail:nth-child(1) .user-img::after {
+    content: '';
+    background-color: #0FE16D;
+    width: 10px;
+    height: 10px;
+    position: absolute;     
+    right: 13px;
+    border-radius: 50%;
+    z-index: 10;
+    bottom: 6px;
+}
+
+.chat-container .chat-detail:nth-child(2) .user-img::after {
+    content: '';
+    background-color: #9A9E9C;
+    width: 10px;
+    height: 10px;
+    position: absolute;
+    right: 13px;
+    border-radius: 50%;
+    z-index: 10;
+    bottom: 6px;
+}
+
+.chat-container .chat-detail:nth-child(3) .user-img::after {
+    content: '';
+    background-color: #0FE16D;
+    width: 10px;
+    height: 10px;
+    position: absolute;
+    right: 13px;
+    border-radius: 50%;
+    z-index: 10;
+    bottom: 6px;
+}
+
+.chat-container .chat-detail .user-details h5{
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.chat-container .chat-detail .user-details p{
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 400;
+    margin-top: 1rem;
+}
+
+.chat-container .chat-detail .text-details p{
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+.chat-container .chat-detail .text-details span{
+    background-color: #F04A4C;
+    width: 24px;
+    height: 24px;
+    margin-top: 0.5rem;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    float: right;
+}
+
+.chat-container .chat-detail:nth-child(2) .text-details span {
+    display: none;
+}
+.chat-container .chat-detail:nth-child(3) .text-details span {
+    display: none;
+}
+
+@media screen and (max-width:500px) {
+    .recent-chat-section{
+        margin: 2rem;
+    }
+    .chat-container .chat-detail{
+        gap: 1rem;
+    }
+}

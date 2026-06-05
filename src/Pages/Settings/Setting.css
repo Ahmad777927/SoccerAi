@@ -1,0 +1,69 @@
+
+
+.setting-container{
+    display: flex;
+    gap: 3rem;
+}
+
+.left-side-vertical-nav{
+    background: linear-gradient(0deg, #ffffff00 42.72%, #ffffff1f 130.67%);
+    padding: 1rem 0;
+    width: 22rem;
+}
+.left-side-vertical-nav .nav-pills .nav-link.active, .nav-pills .show>.nav-link{
+    background-color: transparent;
+    color: #2ccfa7;
+    font-weight: 600;
+}
+
+.nav-link:focus-visible{
+    box-shadow: 0 0 0 .25rem rgba(44, 207, 167,.25) !important;
+}
+
+.nav-link:focus, .nav-link:hover{
+    color: #2CCFA7 !important;
+}
+
+.left-side-vertical-nav .nav-link{
+    color: #4C535F;
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+
+
+.left-side-vertical-nav h4{
+    font-size: 18px;
+    color: #949494;
+    font-weight:600;
+    margin-left: 1rem;
+}
+
+.tab-content1{
+    background: linear-gradient(0deg, #ffffff00 42.72%, #ffffff1f 130.67%);
+    width: 100%;
+    padding: 1.5rem;
+   
+    position: relative;
+    /* height: 70vh; */
+}
+
+@media screen and (max-width:991px) {
+    .setting-container{
+        flex-direction: column;
+        max-width: none !important;
+    }
+    .left-side-vertical-nav{
+        width: 100%;
+    }
+    .add-wallet-section .button-group-area{
+        margin-top: 1rem;
+    }
+}
+
+@media screen and (max-width:450px) {
+    .left-side-vertical-nav h4{
+        font-size: 1.2rem !important;
+    }
+}
+

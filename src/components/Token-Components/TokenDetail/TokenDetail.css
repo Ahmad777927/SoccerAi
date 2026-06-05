@@ -1,0 +1,49 @@
+.reward-content h3{
+    font-weight: 700;
+}
+
+.token-detail-section{
+    margin-top: 4rem;
+}
+
+.token-detail-section  .reward-detail-area{
+    max-width: 1140px;
+    margin: auto;
+}
+
+.token-detail-section  .reward-content img{
+    max-width: 80%;
+}
+
+.token-detail-section  .reward-content:nth-child(2){
+    gap: 8rem;
+}
+
+.token-detail-section  .reward-content:nth-child(2){
+    margin-top: 0;
+}
+
+.token-detail-section  .reward-content:nth-child(3){
+    position: relative;
+    left: 3rem;
+}
+
+@media screen and (max-width:800px) {
+    .token-detail-section .reward-content:nth-child(2){
+        gap: 4rem;
+    }
+    .token-detail-section .reward-content:nth-child(3){
+        left: 0;
+        margin-top: 4rem;
+    }
+}
+
+@media screen and (max-width:530px) {
+    .token-detail-section  .reward-content:nth-child(2){
+        gap: 2rem;
+    }
+    .token-detail-section .reward-content:nth-child(3){
+        left: 0;
+    }
+}
+

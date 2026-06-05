@@ -1,0 +1,112 @@
+.reward-main-section{
+    max-width: 1100px;
+    margin: auto;
+    margin-top: 4rem;
+}
+.reward-main-container .reward-heading-area{
+    text-align: center;
+}
+
+.reward-main-container .reward-heading-area h3{
+    font-size: 3rem;
+    text-shadow: 0px 1px 2px #0F051D;
+    margin-bottom: 4rem;
+    color: #fff;
+}
+
+.reward-main-container .reward-heading-area h3 span{
+    color: #2CCFA7;
+}
+.reward-content{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.reward-content span{
+    color: #2CCFA7;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.reward-content h3{
+    font-size: 3rem;
+    color: #fff;
+}
+
+.reward-content p{
+    color: #fff;
+    font-size: 0.9rem;
+    margin: 1rem 0;
+    width: 30rem;
+    line-height: 1.6rem;
+}
+
+.reward-content a{
+    text-decoration: none;
+}
+
+.reward-content button{
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid #2CCFA7;
+    color: #2CCFA7;
+    font-weight: 700;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+
+.reward-content:nth-child(2) .left-side-reward-area{
+    position: relative;
+    left: 4rem;
+}
+
+.reward-content:nth-child(2) h3 {
+    width: 25rem;
+}
+
+.reward-content:nth-child(2){
+    flex-direction: row-reverse;
+    margin-top: 4rem;
+}
+
+@media screen and (max-width:800px) {
+    .reward-content{
+        flex-direction: column;
+        gap: 2rem;
+        padding: 0 2rem ;
+    }
+    .reward-content:nth-child(2) .left-side-reward-area{
+        position: static;
+    }
+    .reward-content:nth-child(2){
+        flex-direction: column;
+        /* position: relative;
+        right: 3rem; */
+    }
+
+    .reward-content h3{
+        font-size: 2.4rem;
+    }
+}
+
+@media screen and (max-width:530px) {
+    .reward-content p{
+        width: fit-content;
+    }
+    .reward-content:nth-child(2) h3{
+        width: fit-content;
+    }
+}
+@media screen and (max-width:450px) {
+    .reward-main-container .reward-heading-area h3{
+        font-size: 2.6rem;
+    }
+    .reward-content{
+        padding: 0 1rem;
+    }
+}

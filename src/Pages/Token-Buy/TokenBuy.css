@@ -1,0 +1,69 @@
+.token-buy-main-section {
+    background: url(../../../public/assets/background.png);
+}
+
+.token-buy-main-container{
+    background-color: #F5F5FF;
+    max-width: 600px;
+    margin: auto;
+    box-shadow:0 23.66px 50.31px 5px #0500591f;
+    border-radius: 9px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding-top: 2rem;
+    height: 38vh;
+}
+.token-buy-main-container h2{
+    font-size: 2rem;
+    color: #000000;
+}
+
+.token-buy-main-container h4{
+    font-size: 2.8rem;
+    color: #fff;
+}
+
+.token-buy-main-container span{
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.token-buy-main-container .btn-group{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.token-buy-main-container .btn-group button{
+    background-color: #2CCFA7;
+    border-radius: 50px;
+    border: none;
+    color: #fff;
+    width: 5rem;
+    height: 2.2rem;
+}
+
+.token-buy-main-container input{
+    border: none;
+    background-color: transparent;
+    text-align: center;
+    font-size: 2rem;
+    width:-webkit-fill-available;
+    color: #fff;
+}
+
+.token-buy-main-container input:focus{
+    outline: none;
+}
+
+.token-buy-main-container input::-webkit-inner-spin-button {
+    display: none;
+}
+
+.token-buy-main-container input::placeholder{
+    color: #fff;
+    font-size: 2rem;
+}

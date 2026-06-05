@@ -1,0 +1,48 @@
+.location-main-container .location-heading{
+    text-align: center;
+    margin-top: 4rem;
+}
+
+.location-main-container .location-heading h3{
+    font-size: 3rem;
+    text-shadow: 0px 1px 2px #0F051D;
+    color: #fff;
+}
+
+.location-main-container .location-heading h3 span{
+    color: #2CCFA7;
+}
+
+.location-main-container .custom-card-area .custom-card-info{
+    border: 1px solid #d4d3d3;
+    border-radius: 24px;
+    padding: 2rem;
+}
+
+.location-main-container .custom-card-area .custom-card-info h4{
+    color: #fff;
+    font-weight: bold;
+}
+@media screen and (max-width:991px) {
+    .location-main-container .custom-card-area{
+        grid-template-columns: minmax(100px, 1fr) 1fr 1fr;
+    }
+}
+
+@media screen and (max-width:800px) {
+    .location-main-container .custom-card-area{
+        grid-template-columns: minmax(100px, 1fr) 1fr;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .location-main-container .custom-card-area .custom-card-info{
+        text-align: center;
+    }
+}
+
+@media screen and (max-width:575px) {
+    .location-main-container .custom-card-area{
+        grid-template-columns: minmax(100px, 1fr);
+    }
+}

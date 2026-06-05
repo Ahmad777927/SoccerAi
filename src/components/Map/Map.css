@@ -1,0 +1,27 @@
+.map-container {
+    text-align: center;
+}
+
+.map-container h3{
+    font-size: 3rem;
+    text-shadow: 0px 1px 2px #0F051D;
+    color: #fff;
+}
+
+.map-container h3 span{
+    color: #2CCFA7;
+}
+
+.map-container .map-area{
+    margin-top: 2rem;
+}
+
+.map-container .map-area img{
+    max-width: 1120px;
+}
+
+@media screen and (max-width:1150px) {
+    .map-container .map-area img{
+        max-width: 80%;
+    }
+}

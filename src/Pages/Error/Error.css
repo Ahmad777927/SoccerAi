@@ -1,0 +1,36 @@
+.error-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 20rem;
+    text-align: center;
+}
+
+.error-container h1{
+    font-size:3rem;
+    color: #fff;
+}
+
+.error-container p{
+    margin: 1rem 0;
+    color: #fff;
+}
+
+.error-container button{
+    width: 8rem;
+    height: 2.5rem;
+    background-color: #2CCFA7;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+    cursor: pointer;
+}
+
+.error-container button a{
+    color: #fff;
+}

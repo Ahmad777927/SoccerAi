@@ -1,0 +1,49 @@
+.token-ai-container .token-ai-heading{
+    text-align: center;
+    margin-top: 4rem;
+}
+
+.token-ai-container .token-ai-heading h1{
+    font-size: 3rem;
+    text-shadow: 0px 1px 2px #0F051D;
+    color: #fff;
+}
+
+.token-ai-container .token-ai-heading h1 span{
+    color: #2CCFA7
+}
+
+.token-ai-container .token-ai-detail{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.token-ai-container .token-ai-detail .token-ai-area{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+.token-ai-container .token-ai-detail .token-ai-area button{
+    width: 10rem;
+    height: 2.4rem;
+    background-color: #2CCFA7;
+    border-radius: 10px;
+    border: none;
+    color: #fff;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+@media screen and (max-width:540px) {
+    .token-ai-container .token-ai-detail{
+        flex-direction: column;
+    }
+    .token-ai-container .token-ai-heading h1 {
+        font-size: 2.4rem;
+    }
+}

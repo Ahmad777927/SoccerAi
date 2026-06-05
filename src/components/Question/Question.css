@@ -1,0 +1,104 @@
+
+.field-area{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.case-detail h2 {
+  text-align: center;
+  color: #fff;
+}
+.case-detail p{
+  color: #2CCFA7;
+  font-weight: 700;
+  text-align: center;
+}
+
+.case-detail input{
+  background-color: #F1F4FF;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #E0E4EC;
+}
+
+.case-detail input:focus{
+  outline: none;
+  box-shadow: 0px 0px 6px #E0E4EC;
+}
+
+.case-detail select{
+  background-color: #F1F4FF;
+  padding: 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #E0E4EC;
+}
+
+.case-detail select:focus{
+  outline: none;
+  box-shadow: 0px 0px 6px #E0E4EC;
+}
+
+.case-detail input::-webkit-inner-spin-button {
+display: none;
+}
+
+
+.case-detail .btn-group{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+
+.case-one-container .btn-group{
+  display: flex;
+  justify-content: end;
+  margin-top: 2rem;
+}
+
+.case-detail .btn-group .next-btn{
+  background-color: #2CCFA7;
+  width: 8rem;
+  height: 2.5rem;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.case-detail .btn-group .prev-btn{
+  background-color: transparent;
+  border: 1px solid #A6A6A6;
+  width: 8rem;
+  height: 2.5rem;
+  border-radius: 8px;
+  color: #A6A6A6;
+  cursor: pointer;
+}
+
+.prev-btn{
+  background-color: #fff;
+  border: 1px solid #A6A6A6;
+  width: 8rem;
+  height: 2.5rem;
+  border-radius: 8px;
+  color: #A6A6A6;
+  cursor: pointer;
+}
+
+.progress-bar {
+    height: 8px;
+    width: 100%;
+    background-color: #D9D9D9 !important;
+    border-radius: 4px !important;
+    margin-bottom: 20px;
+    overflow: hidden;
+  }
+  
+  .progress-bar-fill {
+    height: 100%;
+    background-color: #2CCFA7; 
+    border-radius: 4px !important;
+    transition: width 0.4s ease-in-out
+  }

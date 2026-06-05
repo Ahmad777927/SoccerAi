@@ -1,0 +1,22 @@
+.add-wallet-container .input-field-area input{
+    background-color: transparent;
+    width: 26rem;
+    border-radius: 10px;
+    color: #fff;
+}
+
+.add-wallet-container .input-field-area label{
+    font-weight: 600;
+}
+
+.add-wallet-container .input-field-area:nth-child(2){
+    margin-top: 1.5rem;
+}
+
+.add-wallet-section .button-group-area{
+    margin-top: 19rem;
+}
+
+.add-wallet-section .button-group-area button:nth-child(1){
+    width: 7rem;
+}

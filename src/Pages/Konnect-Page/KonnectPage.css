@@ -1,0 +1,26 @@
+.konnect-hero .left-side-section .konnect-img-text{
+    display: block !important; 
+    width: 15rem;
+    margin-bottom: 1rem;
+    margin-top: 3rem;
+}
+
+.konnect-hero .main-hero-section-container{
+    align-items: center;
+}
+
+.konnect-hero h1{
+    display: none !important;
+}
+
+.konnect-hero .right-side-section img:nth-child(2){
+    display: none !important;
+}
+.konnect-section .zig-line{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem 0;
+}
+
+
